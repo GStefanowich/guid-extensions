@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GuidExtensions", "GuidExtensions.csproj", "{B251ED9B-33B0-4B49-9AA7-A3B646A77D3C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B251ED9B-33B0-4B49-9AA7-A3B646A77D3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B251ED9B-33B0-4B49-9AA7-A3B646A77D3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B251ED9B-33B0-4B49-9AA7-A3B646A77D3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B251ED9B-33B0-4B49-9AA7-A3B646A77D3C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

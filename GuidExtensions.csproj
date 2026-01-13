@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <RootNamespace>TheElm.UUID</RootNamespace>
+        
+        <AssemblyName>TheElm.UUID</AssemblyName>
+        <OutputType>Library</OutputType>
+        
+        <!-- NuGet -->
+        <PackageId>TheElm.UUID</PackageId>
+        <Version>1.0.0</Version>
+        
+        <PublishRelease>true</PublishRelease>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        
+        <!-- Package Information -->
+        <ProductName>TheElm.UUID</ProductName>
+        <Authors>Greg Stefanowich</Authors>
+        <Description>A Guid/UUID Extension library</Description>
+        
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageProjectUrl>https://github.com/GStefanowich/guid-extensions</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/GStefanowich/guid-extensions</RepositoryUrl>
+        <PackageTags>guid</PackageTags>
+        <NeutralLanguage>en</NeutralLanguage>
+    </PropertyGroup>
+    <ItemGroup>
+        <None Include="README.md" Pack="true" PackagePath=""/>
+    </ItemGroup>
+</Project>
